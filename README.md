@@ -2,9 +2,9 @@
 
 *a sketchbook for autonomous flight*
 
-A browser-based 3D playground for UAV experiments, drawn as if someone sketched a city onto notebook paper with a blue pen. You can fly a quadcopter, run a leader–follower swarm through live formation changes, draw waypoint missions on the ground and inspect telemetry, all inside a real Three.js scene.
+### ▶ [Play it live → doodle-flight-lab.vercel.app](https://doodle-flight-lab.vercel.app)
 
-**Live:** https://doodle-flight-lab.vercel.app
+A browser-based 3D playground for UAV experiments, drawn as if someone sketched a city onto notebook paper with a blue pen. You can fly a quadcopter, run a leader–follower swarm through live formation changes, draw waypoint missions on the ground and inspect telemetry, all inside a real Three.js scene.
 
 > Simulation and visualisation only. It is not connected to, and must not be connected to, any real aircraft, flight controller or hardware.
 
