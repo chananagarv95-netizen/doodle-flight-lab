@@ -4,6 +4,8 @@
 
 A browser-based 3D playground for UAV experiments, drawn as if someone sketched a city onto notebook paper with a blue pen. You can fly a quadcopter, run a leader–follower swarm through live formation changes, draw waypoint missions on the ground and inspect telemetry, all inside a real Three.js scene.
 
+**Live:** https://doodle-flight-lab.vercel.app
+
 > Simulation and visualisation only. It is not connected to, and must not be connected to, any real aircraft, flight controller or hardware.
 
 ![Main menu with the live formation preview](docs/menu.jpg)
