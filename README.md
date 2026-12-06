@@ -1,8 +1,17 @@
-# Doodle Flight Lab
+<div align="center">
 
-*a sketchbook for autonomous flight*
+<img src="docs/hero.svg" alt="Doodle Flight Lab - a pen sketches a flight path and a doodle quadcopter flies it" width="100%">
 
-### ▶ [Play it live → doodle-flight-lab.vercel.app](https://doodle-flight-lab.vercel.app)
+[![Play it live](https://img.shields.io/badge/▶_Play_it_live-doodle--flight--lab.vercel.app-2339d6?style=for-the-badge)](https://doodle-flight-lab.vercel.app)
+![Three.js](https://img.shields.io/badge/Three.js-react--three--fiber-000?style=flat-square&logo=threedotjs)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+
+<img src="docs/flight-lab.gif" alt="The live 3D scene: a sketch-style city with a five-UAV formation (real capture, sped up)" width="640">
+
+<sub>Real capture of the live 3D scene, sped up.</sub>
+
+</div>
 
 A browser-based 3D playground for UAV experiments, drawn as if someone sketched a city onto notebook paper with a blue pen. You can fly a quadcopter, run a leader–follower swarm through live formation changes, draw waypoint missions on the ground and inspect telemetry, all inside a real Three.js scene.
 
@@ -12,7 +21,6 @@ A browser-based 3D playground for UAV experiments, drawn as if someone sketched 
 ![Swarm Lab: diamond formation with link overlay](docs/swarm-lab.jpg)
 ![Mission Editor: the formation climbing over a building toward waypoint 2](docs/mission.jpg)
 
-*(Screenshots are real captures; replace them with a GIF when you have one.)*
 
 ## Features
 

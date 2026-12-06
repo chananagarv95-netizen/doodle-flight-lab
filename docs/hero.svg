@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Doodle Flight Lab: a pen sketches a flight path and a doodle quadcopter flies it through checkpoint rings">
+<defs>
+  <pattern id="rule" width="40" height="34" patternUnits="userSpaceOnUse"><path d="M0 33.5H40" stroke="#b9c4ee" stroke-width="1.2" fill="none"/></pattern>
+  <clipPath id="c"><rect width="1200" height="340" rx="16"/></clipPath>
+  <path id="route" d="M600 250 C 690 90, 790 300, 880 170 S 1020 60, 1110 190"/>
+</defs>
+<style>
+  .hand{font-family:"Segoe Print","Bradley Hand","Comic Sans MS","Chalkboard SE",cursive;fill:#2339d6}
+  .pen{fill:none;stroke:#2339d6;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<g clip-path="url(#c)">
+  <rect width="1200" height="340" fill="#faf8ef"/><rect width="1200" height="340" fill="url(#rule)"/>
+  <path d="M74 0V340" stroke="#e0505a" stroke-width="2" opacity=".7"/>
+  <text x="110" y="128" class="hand" font-size="68" font-weight="700">DOODLE FLIGHT LAB</text>
+  <path d="M112 150 C 300 164 420 140 640 152" class="pen" stroke="#d62839" stroke-width="4"><animate attributeName="stroke-dasharray" values="0 600;560 600" dur="1.6s" fill="freeze"/></path>
+  <text x="112" y="204" class="hand" font-size="28">a sketchbook for autonomous flight</text>
+  <text x="112" y="250" class="hand" font-size="20" opacity=".8">fly · swarm · plan missions  —  simulation only</text>
+
+  <!-- the pen draws the route -->
+  <use href="#route" class="pen" stroke-dasharray="9 9" opacity=".55"/>
+  <use href="#route" class="pen" stroke-dasharray="900" stroke-dashoffset="900"><animate attributeName="stroke-dashoffset" values="900;0;0;900" keyTimes="0;.55;.9;1" dur="7s" repeatCount="indefinite"/></use>
+
+  <!-- checkpoint rings -->
+  <g class="pen" stroke="#d62839" stroke-width="2.6">
+    <ellipse cx="690" cy="168" rx="16" ry="34"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.9;1" dur="7s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="880" cy="170" rx="16" ry="34"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.3;.38;.9;1" dur="7s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="1020" cy="108" rx="16" ry="34"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.5;.58;.9;1" dur="7s" repeatCount="indefinite"/></ellipse>
+  </g>
+
+  <!-- the quad -->
+  <g>
+    <g class="pen" stroke-width="2.6">
+      <path d="M-16 -8L16 8M-16 8L16 -8"/>
+      <rect x="-7" y="-5" width="14" height="10" rx="3" fill="#2339d6"/>
+      <g stroke="#2339d6"><ellipse cx="-17" cy="-9" rx="9" ry="2.6"><animate attributeName="rx" values="9;2;9" dur=".18s" repeatCount="indefinite"/></ellipse>
+        <ellipse cx="17" cy="-9" rx="9" ry="2.6"><animate attributeName="rx" values="2;9;2" dur=".18s" repeatCount="indefinite"/></ellipse>
+        <ellipse cx="-17" cy="9" rx="9" ry="2.6"><animate attributeName="rx" values="2;9;2" dur=".18s" repeatCount="indefinite"/></ellipse>
+        <ellipse cx="17" cy="9" rx="9" ry="2.6"><animate attributeName="rx" values="9;2;9" dur=".18s" repeatCount="indefinite"/></ellipse></g>
+    </g>
+    <animateMotion dur="7s" repeatCount="indefinite" keyPoints="0;1;1;0" keyTimes="0;.55;.9;1" calcMode="linear" rotate="0"><mpath href="#route"/></animateMotion>
+  </g>
+</g></svg>
